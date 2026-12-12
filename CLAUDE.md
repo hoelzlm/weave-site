@@ -6,4 +6,4 @@ Issues tracked in GitHub Issues on `hoelzlm/weave-site` (specs as parent issues,
 
 ### Domain docs
 
-Single-context: `CONTEXT.md` + `docs/adr/` at repo root. See `~/Developer/weave/weave-agent-home/docs/agents/domain.md`.
+Decisions in `docs/adr/`. No glossary of its own: use the app's vocabulary in `../app/GLOSSARY.md`.
